@@ -147,6 +147,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingTop: 15,
     paddingBottom: 10,
+    fontSize: 32,
   },
 
   list: {
