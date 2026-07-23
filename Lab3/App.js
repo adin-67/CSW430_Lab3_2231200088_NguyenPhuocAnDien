@@ -10,7 +10,7 @@ import {
   SafeAreaView,
 } from 'react-native-safe-area-context';
 
-import Product_Search from './Products/Product_Search';
+import Product_Detail from './Products/Product_Detail';
 
 const theme = {
   ...MD2LightTheme,
@@ -26,7 +26,7 @@ const App = () => {
     <SafeAreaProvider>
       <PaperProvider theme={theme}>
         <SafeAreaView style={{flex: 1}}>
-          <Product_Search />
+          <Product_Detail />
         </SafeAreaView>
       </PaperProvider>
     </SafeAreaProvider>
